@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Silfrancis Soriano — VisionQuantum  
+# 👋 Hi, I'm Silfrancis Soriano — AIVisionQuantum  
 ### 🚀 Aspiring AI Engineer | Python Learner | DevOps & Networking Foundations
 
 Welcome to my GitHub!  
